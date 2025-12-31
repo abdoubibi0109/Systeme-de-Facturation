@@ -1,0 +1,7 @@
+type de toit;Identifiant;Type de couverture;Prix par pied carré;Durée de vie
+1;1;Membrane élastomère;31.75;30 ans
+1;2;Membrane TPO;23.25;28 ans
+1;3;Membrane EPDM;22.50;25 ans
+2;4;Bardeaux en asphalte;8.50;20 ans
+2;5;Métal (Bac Acier, Zinc);36.50;50 ans
+2;6;Ardoise;46.25;125 ans
